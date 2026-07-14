@@ -1,0 +1,1 @@
+A language-agnostic chatbot is an AI conversational agent that can understand, process, and respond in multiple languages without needing separate, hardcoded systems for each one. It typically works by using built-in language detection and advanced machine translation, allowing users to interact in their native tongue. 
